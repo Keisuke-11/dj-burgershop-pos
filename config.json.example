@@ -1,0 +1,8 @@
+{
+  "ServerIP": "localhost",
+  "BackupServerIP": "",
+  "DatabaseName": "dj_burgershop",
+  "Username": "root",
+  "Password": "",
+  "Port": "3306"
+}
